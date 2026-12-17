@@ -1,0 +1,128 @@
+{
+  "dataset_sha256": "c2f9bf95f366222ac8d3290d0cab7ccae3ed8b2f847292a0db9c970c62f76b2c",
+  "search": "519e1d5b309ea342229a",
+  "winner": "adaptive_calibrated",
+  "members": {
+    "lgb_opt": {
+      "family": "lightgbm",
+      "params": {
+        "learning_rate": 0.04143349918590508,
+        "num_leaves": 50,
+        "min_child_samples": 47,
+        "reg_lambda": 0.5077287466352276,
+        "colsample_bytree": 0.9201863078425427,
+        "subsample": 0.8677438910649385
+      },
+      "engineered": "all",
+      "n_iter": 1187
+    },
+    "cb_opt": {
+      "family": "catboost",
+      "params": {
+        "learning_rate": 0.05637732810476971,
+        "depth": 7,
+        "l2_leaf_reg": 8.741169448864675,
+        "random_strength": 0.4550475813202185
+      },
+      "engineered": "all",
+      "n_iter": 1096
+    },
+    "bag_1": {
+      "family": "lightgbm",
+      "params": {
+        "learning_rate": 0.04143349918590508,
+        "num_leaves": 50,
+        "min_child_samples": 47,
+        "reg_lambda": 0.5077287466352276,
+        "colsample_bytree": 0.9201863078425427,
+        "subsample": 0.8677438910649385
+      },
+      "engineered": "all",
+      "n_iter": 1187,
+      "bootstrap_seed": 142
+    },
+    "bag_2": {
+      "family": "lightgbm",
+      "params": {
+        "learning_rate": 0.04143349918590508,
+        "num_leaves": 50,
+        "min_child_samples": 47,
+        "reg_lambda": 0.5077287466352276,
+        "colsample_bytree": 0.9201863078425427,
+        "subsample": 0.8677438910649385
+      },
+      "engineered": "all",
+      "n_iter": 1187,
+      "bootstrap_seed": 143
+    },
+    "bag_3": {
+      "family": "lightgbm",
+      "params": {
+        "learning_rate": 0.04143349918590508,
+        "num_leaves": 50,
+        "min_child_samples": 47,
+        "reg_lambda": 0.5077287466352276,
+        "colsample_bytree": 0.9201863078425427,
+        "subsample": 0.8677438910649385
+      },
+      "engineered": "all",
+      "n_iter": 1187,
+      "bootstrap_seed": 144
+    }
+  },
+  "group_feature": "salary_6to12m_avg",
+  "branches": [
+    "нет истории",
+    "есть история"
+  ],
+  "weights": [
+    [
+      0.7999999999999999,
+      0.05,
+      0.05000000000000001,
+      0.05000000000000001,
+      0.05000000000000001
+    ],
+    [
+      0.4625,
+      0.08750000000000001,
+      0.15,
+      0.15,
+      0.15
+    ]
+  ],
+  "offsets": [
+    -1092.8474270374427,
+    -1166.7391541045126
+  ],
+  "constant": null,
+  "exclusions": [
+    "id",
+    "dt",
+    "target",
+    "w",
+    "incomeValue",
+    "incomeValueCategory",
+    "first_salary_income",
+    "label_Below_50k_share_r1",
+    "label_500k_to_1M_share_r1",
+    "label_Above_1M_share_r1"
+  ],
+  "seed": 42,
+  "versions": {
+    "python": "3.12.14",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "optuna": "5.1.0",
+    "cloudpickle": "3.1.3",
+    "joblib": "1.5.3",
+    "ipython": "9.18.1",
+    "ipykernel": "7.4.0",
+    "sqlalchemy": "2.1.10"
+  }
+}

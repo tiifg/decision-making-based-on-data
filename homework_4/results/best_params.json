@@ -1,0 +1,32 @@
+{
+  "lightgbm": {
+    "family": "lightgbm",
+    "params": {
+      "learning_rate": 0.04143349918590508,
+      "num_leaves": 50,
+      "min_child_samples": 47,
+      "reg_lambda": 0.5077287466352276,
+      "colsample_bytree": 0.9201863078425427,
+      "subsample": 0.8677438910649385
+    },
+    "engineered": "all",
+    "n_iter": 1187,
+    "trial": 3,
+    "WMAE": 64531.729759428374,
+    "seconds": 37.420358169
+  },
+  "catboost": {
+    "family": "catboost",
+    "params": {
+      "learning_rate": 0.05637732810476971,
+      "depth": 7,
+      "l2_leaf_reg": 8.741169448864675,
+      "random_strength": 0.4550475813202185
+    },
+    "engineered": "all",
+    "n_iter": 1096,
+    "trial": 0,
+    "WMAE": 71791.15150406418,
+    "seconds": 99.87382663100016
+  }
+}
